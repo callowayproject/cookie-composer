@@ -15,19 +15,15 @@ git clone https://github.com/coordt/cookie-composer.git
 # Enter the repository
 cd cookie-composer
 
-# Create then activate a virtual environment
-python -m venv venv
-source venv/bin/activate
-
-# Install the development requirements
-python -m pip install -r requirements/dev.txt
+# Create a virtual environment with the development requirements. It needs https://docs.astral.sh/uv/
+uv sync --all-extras
 ```
 
 ### Run tests
 
 Once setup, you should be able to run tests:
 ```
-pytest
+uv run pytest
 ```
 
 ## Install Pre-commit Hooks

@@ -83,7 +83,7 @@ plugins:
       custom_templates: overrides/mkdocstrings
       handlers:
         python:
-          import:
+          inventories:
             - https://docs.python.org/3/objects.inv
             - https://docs.pydantic.dev/latest/objects.inv
             - https://jinja.palletsprojects.com/en/3.1.x/objects.inv
