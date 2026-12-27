@@ -4,6 +4,9 @@ on:
   push:
     branches: [ "master" ]
 
+permissions:
+  contents: write
+
 jobs:
   build:
 
@@ -11,21 +14,16 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
-          token: ${{ secrets.PAT }}
 
-      - name: Set up Python 3.10
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.10"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
 
       - name: Install dependencies
-        run: |
-          git pull --all
-          python -m pip install ".[docs]"
+        run: uv sync --python 3.12 --extra docs
 
       - name: Build and deploy documentation
         run: |
-          mkdocs gh-deploy --strict -v
+          uv run mkdocs gh-deploy --strict -v
