@@ -34,7 +34,7 @@ jobs:
       run: uv run pytest --cov-report=xml:test-reports/coverage.xml
 
     - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@v5
+      uses: codecov/codecov-action@v7
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
         files: test-reports/coverage.xml
