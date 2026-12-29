@@ -1,6 +1,7 @@
 name: Bump the version on merge
 
 on:
+  workflow_dispatch: # To retry a release by hand.
   # Not `pull_request: closed`: when that pull request comes from a fork, the workflow gets no secrets.
   push:
     branches: [master]
