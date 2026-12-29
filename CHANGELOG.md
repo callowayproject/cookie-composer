@@ -1,5 +1,116 @@
 # Changelog
 
+## Unreleased (2026-12-29)
+[Compare the full difference.](https://github.com/coordt/cookie-composer/compare/0.13.1...HEAD)
+
+### Fixes
+
+- Fix the version preview on Dependabot pull requests. [eba1cc1](https://github.com/coordt/cookie-composer/commit/eba1cc15bd9ce7e2f69b6d95a900efe945bbeb8d)
+    
+  Dependabot runs can't read Actions secrets, so the PAT was empty. Use the built-in token instead.
+### Other
+
+- Set up the shared GitHub workflows. [26d83d1](https://github.com/coordt/cookie-composer/commit/26d83d184601073259f15e8afcaacadafc0ab6ad)
+    
+- Bump soupsieve from 2.10 to 4.0. [c42cd2d](https://github.com/coordt/cookie-composer/commit/c42cd2d5d4230adb317f74ed7b03c93319ef3e83)
+    
+  Bumps [soupsieve](https://github.com/facelessuser/soupsieve) from 2.10 to 4.0.
+  - [Release notes](https://github.com/facelessuser/soupsieve/releases)
+  - [Commits](https://github.com/facelessuser/soupsieve/compare/2.10...4.0)
+
+  ---
+  **updated-dependencies:** - dependency-name: soupsieve
+dependency-version: '4.0'
+dependency-type: indirect
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- Bump the github-actions group across 1 directory with 2 updates. [fa1f07b](https://github.com/coordt/cookie-composer/commit/fa1f07bf65b332ee8eb014a841256cdd64254c11)
+    
+  Bumps the github-actions group with 2 updates in the / directory: [actions/checkout](https://github.com/actions/checkout) and [codecov/codecov-action](https://github.com/codecov/codecov-action).
+
+
+  Updates `actions/checkout` from 4 to 7
+  - [Release notes](https://github.com/actions/checkout/releases)
+  - [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/actions/checkout/compare/v4...v7)
+
+  Updates `codecov/codecov-action` from 5 to 7
+  - [Release notes](https://github.com/codecov/codecov-action/releases)
+  - [Changelog](https://github.com/codecov/codecov-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/codecov/codecov-action/compare/v5...v7)
+
+  ---
+  **updated-dependencies:** - dependency-name: actions/checkout
+dependency-version: '7'
+dependency-type: direct:production
+update-type: version-update:semver-major
+dependency-group: github-actions
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- [pre-commit.ci] pre-commit autoupdate. [5e6a6d3](https://github.com/coordt/cookie-composer/commit/5e6a6d380bc78a2c3c4a83b21a56fe97d766fcea)
+    
+  **updates:** - [github.com/astral-sh/ruff-pre-commit: v0.8.2 → v0.17.5](https://github.com/astral-sh/ruff-pre-commit/compare/v0.8.2...v0.17.5)
+
+- Move to uv and drop end-of-life Python versions. [fc0ae51](https://github.com/coordt/cookie-composer/commit/fc0ae5198faf174a044667968271fe9f5cd1c41e)
+    
+- Set up the shared review workflow. [086fdeb](https://github.com/coordt/cookie-composer/commit/086fdebf8496fd139ab3697470fa9451c2edea6a)
+    
+- Bump codecov/codecov-action from 4 to 5 in the github-actions group. [da18cd9](https://github.com/coordt/cookie-composer/commit/da18cd9268eefcc465fd3455b2be411852e18b33)
+    
+  Bumps the github-actions group with 1 update: [codecov/codecov-action](https://github.com/codecov/codecov-action).
+
+
+  Updates `codecov/codecov-action` from 4 to 5
+  - [Release notes](https://github.com/codecov/codecov-action/releases)
+  - [Changelog](https://github.com/codecov/codecov-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/codecov/codecov-action/compare/v4...v5)
+
+  ---
+  **updated-dependencies:** - dependency-name: codecov/codecov-action
+dependency-type: direct:production
+update-type: version-update:semver-major
+dependency-group: github-actions
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+- [pre-commit.ci] pre-commit autoupdate. [505e3fb](https://github.com/coordt/cookie-composer/commit/505e3fb6baa8c292e74972c5819648d01c7ce08e)
+    
+  **updates:** - [github.com/astral-sh/ruff-pre-commit: v0.4.3 → v0.8.2](https://github.com/astral-sh/ruff-pre-commit/compare/v0.4.3...v0.8.2)
+
+- [pre-commit.ci] pre-commit autoupdate. [4704a19](https://github.com/coordt/cookie-composer/commit/4704a19bffb7cb273c5859b129aff7c9a261e27e)
+    
+  **updates:** - [github.com/astral-sh/ruff-pre-commit: v0.4.2 → v0.4.3](https://github.com/astral-sh/ruff-pre-commit/compare/v0.4.2...v0.4.3)
+
+- Bump the github-actions group with 3 updates. [d89d6b4](https://github.com/coordt/cookie-composer/commit/d89d6b458880eeb67efe3146a16b60143f9724b2)
+    
+  Bumps the github-actions group with 3 updates: [actions/checkout](https://github.com/actions/checkout), [actions/setup-python](https://github.com/actions/setup-python) and [codecov/codecov-action](https://github.com/codecov/codecov-action).
+
+
+  Updates `actions/checkout` from 3 to 4
+  - [Release notes](https://github.com/actions/checkout/releases)
+  - [Changelog](https://github.com/actions/checkout/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/actions/checkout/compare/v3...v4)
+
+  Updates `actions/setup-python` from 4 to 5
+  - [Release notes](https://github.com/actions/setup-python/releases)
+  - [Commits](https://github.com/actions/setup-python/compare/v4...v5)
+
+  Updates `codecov/codecov-action` from 3 to 4
+  - [Release notes](https://github.com/codecov/codecov-action/releases)
+  - [Changelog](https://github.com/codecov/codecov-action/blob/main/CHANGELOG.md)
+  - [Commits](https://github.com/codecov/codecov-action/compare/v3...v4)
+
+  ---
+  **updated-dependencies:** - dependency-name: actions/checkout
+dependency-type: direct:production
+update-type: version-update:semver-major
+dependency-group: github-actions
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
+
+
 ## 0.13.1 (2024-05-05)
 [Compare the full difference.](https://github.com/coordt/cookie-composer/compare/0.13.0...0.13.1)
 
