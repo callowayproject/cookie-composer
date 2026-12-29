@@ -1,3 +1,3 @@
 """The Cookiecutter Composer."""
 
-__version__: str = "0.13.1"
+__version__: str = "0.13.2"

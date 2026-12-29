@@ -1,7 +1,7 @@
 # Changelog
 
-## Unreleased (2026-12-29)
-[Compare the full difference.](https://github.com/coordt/cookie-composer/compare/0.13.1...HEAD)
+## 0.13.2 (2026-12-29)
+[Compare the full difference.](https://github.com/coordt/cookie-composer/compare/0.13.1...0.13.2)
 
 ### Fixes
 
@@ -9,6 +9,22 @@
     
   Dependabot runs can't read Actions secrets, so the PAT was empty. Use the built-in token instead.
 ### Other
+
+- Allow starting a release by hand. [e5d27d7](https://github.com/coordt/cookie-composer/commit/e5d27d7b6081c35c9f18f000e875c685ae4316b7)
+    
+- Bump cookiecutter from 2.6.0 to 2.7.1. [3dc8a31](https://github.com/coordt/cookie-composer/commit/3dc8a31526c4dda311f477e10d3f71b4e57153da)
+    
+  Bumps [cookiecutter](https://github.com/cookiecutter/cookiecutter) from 2.6.0 to 2.7.1.
+  - [Release notes](https://github.com/cookiecutter/cookiecutter/releases)
+  - [Commits](https://github.com/cookiecutter/cookiecutter/compare/2.6.0...v2.7.1)
+
+  ---
+  **updated-dependencies:** - dependency-name: cookiecutter
+dependency-version: 2.7.1
+dependency-type: direct:production
+update-type: version-update:semver-minor
+
+  **signed-off-by:** dependabot[bot] <support@github.com>
 
 - Set up the shared GitHub workflows. [26d83d1](https://github.com/coordt/cookie-composer/commit/26d83d184601073259f15e8afcaacadafc0ab6ad)
     
@@ -110,6 +126,11 @@ dependency-group: github-actions
 
   **signed-off-by:** dependabot[bot] <support@github.com>
 
+### Updates
+
+- Remove the old release workflows and fix the release path rules. [316156a](https://github.com/coordt/cookie-composer/commit/316156a4a3ced7bf3a22a1de591231fea310486c)
+    
+  For callowayproject/.github#16.
 
 ## 0.13.1 (2024-05-05)
 [Compare the full difference.](https://github.com/coordt/cookie-composer/compare/0.13.0...0.13.1)
